@@ -13,8 +13,12 @@ Represents a shapefile, it needs: .shp, .dbf, .shx and .qix
 ### Methods
 
 #### crosses(geometry, options, callback)
-See [jsts.geometry.Geometry.crosses])file:///home/rthoth.arch/GITs/jsts/doc/api/symbols/jsts.geom.Geometry.html#crosses)
-{jsts.geom.Geometry}   geometry -
-{Object}  options  [See Options](#options)
-{Function} callback callback-stream [See CallbackStream](#callbackStream)
+See 
 
+[jsts.geometry.Geometry.crosses](http://bjornharrtell.github.io/jsts/doc/api/symbols/jsts.geom.Geometry.html#crosses)
+
+***geometry*** _jsts.geom.Geometry_
+
+***options*** _Object_  [See Options](#options)
+
+***callback*** _Function_ callback-stream [See CallbackStream](#callbackStream)
