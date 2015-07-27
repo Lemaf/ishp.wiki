@@ -12,7 +12,7 @@ Represents a shapefile, it needs: .shp, .dbf, .shx and .qix
 
 ### Methods
 
-#### crosses(geometry, options, callback)
+#### Shapefile.crosses(geometry, options, callback)
 See 
 
 [jsts.geometry.Geometry.crosses](http://bjornharrtell.github.io/jsts/doc/api/symbols/jsts.geom.Geometry.html#crosses)
