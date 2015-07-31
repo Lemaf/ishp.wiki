@@ -2,7 +2,7 @@
 
 ---
 
-A spatial indexed ([qix](qix) quadtree) Shapefile reader
+A spatial indexed ([qix](Qix Format) quadtree) Shapefile reader
 
 ishp uses qix quadtree, you can use [mapserver](http://mapserver.org/utilities/shptree.html) or [Quantum GIS](http://www.qgis.org/) to create a qix file.
 
@@ -26,4 +26,4 @@ brazil.intersects(geometry, function(err, feature) {
 ```
 ---
 ## References
-* [ShapeFile](ShapeFile)
+* [ShapeFile](ShapeFile Reference)
