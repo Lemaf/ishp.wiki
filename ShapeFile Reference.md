@@ -1,6 +1,4 @@
-# module ishp Api
-
-## class Shapefile
+# class Shapefile
 Represents a shapefile. A shapefile is a set of files: .shp, .dbf, .shx and .qix.
 
 

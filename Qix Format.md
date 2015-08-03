@@ -13,7 +13,7 @@ Header {
 }
 ```
 
-* Structure of qix node (record)
+* Structure of qix node (record).
 
 ```c
 Node {
