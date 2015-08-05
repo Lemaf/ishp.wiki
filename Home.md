@@ -27,3 +27,4 @@ brazil.intersects(geometry, function(err, feature) {
 ---
 ## References
 * [ShapeFile](ShapeFile Reference)
+* [Qix](Qix Format)
