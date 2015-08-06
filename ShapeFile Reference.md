@@ -72,6 +72,20 @@ See [jsts.geometry.Geometry.isWithinDistance](http://bjornharrtell.github.io/jst
 
 ---
 
+### searchRecord(filter, iterator, done)
+
+**Function** *filter* function(record, index)
+
+**Function** *iterator* function(feature, index, next)
+  * **Object** *feature*
+  * **Number** *index*
+  * **Function** *next* function(err?), search next feature, with or without error
+
+**Function** *done* function(error?)
+  * **Error** *error* if an error
+
+---
+
 ### within(geometry, [options], callback)
 See [jsts.geometry.Geometry.within](http://bjornharrtell.github.io/jsts/doc/api/symbols/jsts.geom.Geometry.html#within)
 
